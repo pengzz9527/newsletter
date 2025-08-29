@@ -1,0 +1,10 @@
+name = "newsletter-onepage"
+type = "javascript"
+compatibility_date = "2025-08-29"
+
+[build]
+command = "npm run build"
+directory = "dist"
+
+[site]
+bucket = "dist"
